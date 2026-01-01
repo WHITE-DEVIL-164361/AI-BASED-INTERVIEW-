@@ -1,0 +1,8 @@
+{
+  "name": "AI INTERVIEWER – Smart Video Interview Platform",
+  "description": "A production-ready AI-powered video interview system featuring real-time Gemini Live API interactions, anti-cheating monitoring, and structured evaluation reports.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
